@@ -1,6 +1,15 @@
-This Notice.txt file contains certain notices of software components included with the software that Qualcomm Atheros, Inc. ("Qualcomm Atheros") is required to provide you. Except where prohibited by the open source license, the content of this notices file is only provided to satisfy Qualcomm Atheros's attribution and notice requirement; your use of these software components together with the Qualcomm Atheros software (Qualcomm Atheros software hereinafter referred to as "Software") is subject to the terms of your agreement from Qualcomm Atheros. Compliance with all copyright laws and software license agreements included in the notice section of this file are the responsibility of the user. Except as may be granted by separate express written agreement, this file provides no license to any patents, trademarks, copyrights, or other intellectual property of Qualcomm Incorporated or any of its subsidiaries.
+This Notice.txt file contains certain notices of software components included with the software that Qualcomm Atheros, Inc. 
+(“Qualcomm Atheros”) is required to provide you. Except where prohibited by the open source license, the content of this 
+notices file is only provided to satisfy Qualcomm Atheros's attribution and notice requirement; your use of these software 
+components together with the Qualcomm Atheros software (Qualcomm Atheros software hereinafter referred to as “Software”) is 
+subject to the terms of your agreement from Qualcomm Atheros. Compliance with all copyright laws and software license agreements 
+included in the notice section of this file are the responsibility of the user. Except as may be granted by separate express 
+written agreement, this file provides no license to any patents, trademarks, copyrights, or other intellectual property of 
+Qualcomm Incorporated or any of its subsidiaries.
 
-Qualcomm is a trademark of Qualcomm Incorporated, registered in the United States and other countries. All Qualcomm Incorporated trademarks are used with permission. Other products and brand names may be trademarks or registered trademarks of their respective owners.
+Qualcomm is a trademark of Qualcomm Incorporated, registered in the United States and other countries. All Qualcomm Incorporated 
+trademarks are used with permission. Other products and brand names may be trademarks or registered trademarks of their respective
+owners.
 
 --------------------
 
@@ -26,9 +35,10 @@ Qualcomm is a trademark of Qualcomm Incorporated, registered in the United State
 --------------------
 
 /*
- * Copyright (c) 2011 Qualcomm Atheros, Inc.
+ * Copyright (c) 2011 Qualcomm Technologies, Inc.
+ * 2011 Qualcomm Atheros, Inc.
  * All Rights Reserved.
- * Qualcomm Atheros Confidential and Proprietary.
+ * Confidential and Proprietary - Qualcomm Technologies, Inc.
  * Notifications and licenses are retained for attribution purposes only.
  */
 /*
@@ -61,9 +71,10 @@ Qualcomm is a trademark of Qualcomm Incorporated, registered in the United State
 --------------------
 
 /*
- * Copyright (c) 2011 Qualcomm Atheros, Inc.
+ * Copyright (c) 2011 Qualcomm Technologies, Inc.
+ * 2011 Qualcomm Atheros, Inc.
  * All Rights Reserved.
- * Qualcomm Atheros Confidential and Proprietary.
+ * Confidential and Proprietary - Qualcomm Technologies, Inc.
  * Notifications and licenses are retained for attribution purposes only.
  */
 /*
@@ -88,9 +99,10 @@ Qualcomm is a trademark of Qualcomm Incorporated, registered in the United State
 --------------------
 
 /*
- * Copyright (c) 2011 Qualcomm Atheros, Inc.
+ * Copyright (c) 2011 Qualcomm Technologies, Inc.
+ * 2011 Qualcomm Atheros, Inc.
  * All Rights Reserved.
- * Qualcomm Atheros Confidential and Proprietary.
+ * Confidential and Proprietary - Qualcomm Technologies, Inc.
  * Notifications and licenses are retained for attribution purposes only.
  */
 /*
@@ -190,9 +202,10 @@ Qualcomm is a trademark of Qualcomm Incorporated, registered in the United State
 --------------------
 
  /*
-  * Copyright (c) 2008, Atheros Communications Inc.
-  *
-  * Copyright (c) 2011 Qualcomm Atheros, Inc.
+  * Copyright (c) 2011 Qualcomm Technologies, Inc.
+  * 2008-2011 Qualcomm Atheros, Inc.
+  * All Rights Reserved.
+  * Confidential and Proprietary - Qualcomm Technologies, Inc.
   * Qualcomm Atheros, Inc. has chosen to take madwifi subject to the BSD license and terms.
   *
   */
@@ -503,8 +516,10 @@ Qualcomm is a trademark of Qualcomm Incorporated, registered in the United State
  * SUCH DAMAGE.
 
 --------------------
-
-# Copyright (c) 2012-2015 Qualcomm Atheros, Inc.
+# Copyright (c) 2012-2015 Qualcomm Technologies, Inc.
+# 2012-2015 Qualcomm Atheros, Inc.
+# All Rights Reserved.
+# Confidential and Proprietary - Qualcomm Technologies, Inc.
 #
 # Permission to use, copy, modify, and/or distribute this software for any
 # purpose with or without fee is hereby granted, provided that the above
@@ -692,9 +707,10 @@ Qualcomm is a trademark of Qualcomm Incorporated, registered in the United State
 --------------------
 
 /*
- * Copyright (c) 2012 Qualcomm Atheros, Inc.
+ * Copyright (c) 2012 Qualcomm Technologies, Inc.
+ * 2012 Qualcomm Atheros, Inc.
  * All Rights Reserved.
- * Qualcomm Atheros Confidential and Proprietary.
+ * Confidential and Proprietary - Qualcomm Technologies, Inc.
  */
 
 /*
