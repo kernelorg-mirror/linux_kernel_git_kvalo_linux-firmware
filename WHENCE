@@ -3595,6 +3595,8 @@ File: ath11k/QCN9074/hw1.0/amss.bin
 File: ath11k/QCN9074/hw1.0/m3.bin
 Version: WLAN.HK.2.5.0.1-01100-QCAHKSWPL_SILICONZ-1
 Licence: ath11k/QCN9074/hw1.0/Notice.txt
+File: ath11k/WCN6855/hw2.0/board-2.bin
+File: ath11k/WCN6855/hw2.0/regdb.bin
 
 Licence: Redistributable. See LICENSE.QualcommAtheros_ath10k for details
 
